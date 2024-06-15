@@ -85,7 +85,7 @@ Supported protocols include
 Only one protocol can be set per rule.
 
 ### Examples
-```
+```snort
 alert udp $EXTERNAL_NET any -> $HOME_NET 53 
 alert tcp $EXTERNAL_NET any -> $HOME_NET 80 
 alert ip any any -> $HOME_NET any 
